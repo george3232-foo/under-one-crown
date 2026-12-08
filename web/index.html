@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#141711">
+    <title>Under One Crown — Indian Banyan</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <main class="experience">
+      <div id="stage" class="stage" aria-label="Under One Crown: interactive three-dimensional scene">
+        <canvas id="scene" aria-label="Banyan tree and forest clearing"></canvas>
+        <img id="reference" alt="Original Blender Cycles render of this view" hidden>
+        <p id="status" class="status" role="status">Loading the banyan and its daylight…</p>
+      </div>
+      <header class="heading interface">
+        <p>Indian banyan <span aria-hidden="true">/</span> <i>Ficus benghalensis</i></p>
+        <h1>Under One Crown</h1>
+      </header>
+      <footer class="controls interface">
+        <p id="hint" class="hint">Drag to orbit · Scroll to zoom · Right-drag to pan</p>
+        <nav class="views" aria-label="Camera views">
+          <button type="button" data-shot="0" aria-pressed="true" disabled>The Whole Crown</button>
+          <button type="button" data-shot="1" aria-pressed="false" disabled>Beneath the Boughs</button>
+        </nav>
+        <button id="lighting" class="lighting" type="button" aria-pressed="true" disabled>Baked lighting</button>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
